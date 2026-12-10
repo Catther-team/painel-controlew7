@@ -2,8 +2,11 @@
 
 > **Este projeto foi feito por IA.** O código, a documentação e este README foram
 > escritos pelo Claude (IA da Anthropic), a partir de pedidos e revisões de uma pessoa.
-> Foi testado só de forma limitada (veja "Estado" no fim) e pode ter erros: leia e teste
+> O projeto pode ter erros: leia e teste
 > antes de usar em produção ou de distribuir.
+
+> **Esse projeto está em revisão por mãos humanas.** A partir do dono, de desenvolvedores voluntários do projeto, claude (IA da Anthropic) e chatgpt (IA da OpenAI). Portanto, o projeto está em alpha e sendo revisado cada vez mais.
+> Saiba mais indo em "release"
 
 Alternativa ao *Configurações do Sistema* do KDE com a organização do Painel de
 Controle do Windows 7: tela inicial por **categorias**, páginas de categoria com
