@@ -1,0 +1,4 @@
+#!/bin/sh
+# Executa direto da pasta do projeto (sem instalar).
+DIR="$(cd "$(dirname "$0")" && pwd)"
+PYTHONPATH="$DIR${PYTHONPATH:+:$PYTHONPATH}" exec python3 -m painel_controle "$@"
