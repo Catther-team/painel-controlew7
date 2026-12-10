@@ -1,6 +1,6 @@
 # Painel de Controle (KDE Plasma)
 
-> **Esse projeto é mantido pela Catther development.** O projeto foi escrito para o [projeto Doortable](https://github.com/Catther-team/Doortable) e portanto, ele se utiliza da base do Debian stable. (o projeto pode estar atrasado em relação ao KDE).
+> **Esse projeto é mantido pela Catther development.** O projeto foi escrito para o [projeto Doortable](https://github.com/Catther-team/Doortable).
 
 > **Este projeto foi feito por IA.** O código, a documentação e este README foram
 > escritos pelo Claude (IA da Anthropic), a partir de pedidos e revisões de uma pessoa.
