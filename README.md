@@ -68,9 +68,8 @@ lista `kcm=(...)` do item em `painel_controle/catalog.py`.
 
 ## Estado
 
-Primeira versão. Testada com Qt offscreen (estilo Fusion + ícones Breeze, claro e
-escuro) e com um `kcmshell6` de mentira para validar a detecção e a abertura dos
-módulos. **Ainda não foi testada num Plasma 6 real**: os ids dos módulos vêm de
+Terceira versão. Testada com Qt offscreen (estilo Fusion + ícones Breeze, claro e
+escuro). **já validados em uma máquina KDE e já estão funcionais**, porém: os ids dos módulos vêm de
 conhecimento do Plasma 6 e podem precisar de ajuste (use `--debug-kcm`).
 
 ## Autoria
