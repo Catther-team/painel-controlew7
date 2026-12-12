@@ -31,7 +31,7 @@ endereço com voltar/avançar e **busca** (ignora acentos).
 
     sudo apt install python3-pyqt6 kde-cli-tools plasma-desktop
 
-Opcionais que habilitam mais itens: `plasma-discover`, `plasma-nm`, `bluedevil`,
+Opcionais que habilitam mais itens: `kloja`, `plasma-nm`, `bluedevil`,
 `print-manager`, `plasma-firewall` (ou `gufw`), `sddm-kcm`, `kinfocenter`,
 `plasma-systemmonitor`, `timeshift`, `flatpak-kcm`, `kwalletmanager`.
 
